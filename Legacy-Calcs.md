@@ -1,0 +1,35 @@
+As of Nov 3 2022, the new version (v2) of InstaCalc is live.
+
+See a list of features: https://instacalc.com/55977?beta=true
+
+
+## Breaking changes
+
+* `m` is now `meter` and not million. Use `M` for million
+* Unit conversions (15 mph to fps) store the result type of the calculation. This result type is carried with the variable and displayed whenever the variable is:
+
+Old behavior:
+
+```
+x = 15 mph in fps  => 22 fps
+x => 22 (no type shown)
+```
+
+New behavior:
+
+```
+x = 15 mph in fps  => 22 feet/sec
+x => 22 feet/sec (type is shown)
+```
+
+## To keep using the old version
+
+You don't need to do anything. All old calcs will use the old v1 engine.
+
+## To upgrade your calc
+
+Clone your calc (`calc title > settings gear > clone calc`). The newer version (created on/after Nov 3, 2022) will use the new engine by default. You can then keep or delete the old calc.
+
+## What about embed codes?
+
+Embeds for old calcs will work as before. New calcs will have their own embed codes, which use the new engine.
