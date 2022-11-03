@@ -1,6 +1,6 @@
 As of Nov 3 2022, the new version (v2) of InstaCalc is live.
 
-See a list of features: https://instacalc.com/55977?beta=true
+See a list of features: https://instacalc.com/56020
 
 
 ## Breaking changes
