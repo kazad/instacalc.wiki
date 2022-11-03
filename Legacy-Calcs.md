@@ -33,3 +33,7 @@ Clone your calc (`calc title > settings gear > clone calc`). The newer version (
 ## What about embed codes?
 
 Embeds for old calcs will work as before. New calcs will have their own embed codes, which use the new engine.
+
+## Can I just upgrade an old calc?
+
+Yes, it'll be a feature most-likely.
