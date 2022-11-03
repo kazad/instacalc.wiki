@@ -6,7 +6,7 @@ See a list of features: https://instacalc.com/55977?beta=true
 ## Breaking changes
 
 * `m` is now `meter` and not million. Use `M` for million
-* Unit conversions (15 mph to fps) store the result type of the calculation. This result type is carried with the variable and displayed whenever the variable is:
+* Unit conversions now store the result type of the calculation. This type is carried along with the variable, and may impact the display:
 
 Old behavior:
 
