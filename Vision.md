@@ -10,4 +10,4 @@ Non-goals
 * The earth is a sphere? False. Error. It's an oblate spheroid.
 * The sky is blue? False. Error. It's only potentially blue 50% of the daylight hours, and of those, it's not always sunny. Therefore, the sky is most likely non-blue.
 
-Trying to be "good enough".
+Trying to err on the side of being helpful.
