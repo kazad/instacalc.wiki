@@ -34,8 +34,9 @@ New behavior:
 $5/3 = $1.67
 ```
 
-I'm still thinking of a good shorthand for inline rounding (perhaps something like `##.##`). But the base case should be that currency symbols show up.
+To round a number, use `round(5/3)`. (I'm still thinking of a good inline shorthand, perhaps `##.##`)
 
+The "least surprising" outcome is that currency symbols are carried-through.
 
 ## To keep using the old version
 
