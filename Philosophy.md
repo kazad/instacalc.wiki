@@ -6,6 +6,7 @@ Goals
 Non-goals
 
 * Super-precise scientific computing. There are better tools.
+* Bulletproof parsing. You can probably trick the parser with some wild syntax. That's ok. Try to do the reasonable thing in most cases.
 
 ## On being "Mostly right"
 
