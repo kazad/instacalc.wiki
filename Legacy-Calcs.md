@@ -36,7 +36,7 @@ $5/3 = $1.67
 
 To round a number, use `round(5/3)`. (I'm still thinking of a good inline shorthand, perhaps `##.##`)
 
-The "least surprising" outcome is that currency symbols are carried-through.
+The "least surprising" outcome for new users is that currency symbols are carried-through.
 
 ## To keep using the old version
 
