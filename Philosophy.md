@@ -1,6 +1,7 @@
 Goals
 * A better back of the envelope: fast, fun, mostly-right
-* Usability first. Don't try to "Teach people the right way". Figure out a reasonable interpretation, run it, explain what was done. 
+* Meet people where they are. Don't try to "educate" them on perfect syntax. Make a reasonable input interpretation, and explain the results.
+* Make the easy things easy, and the hard things possible.
 
 Non-goals
 
