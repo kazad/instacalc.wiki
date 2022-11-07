@@ -5,22 +5,37 @@ See a list of features: https://instacalc.com/56020
 
 ## Breaking changes
 
+### m is meter
+
 * `m` is now `meter` and not million. Use `M` for million
 * Unit conversions now store the result type of the calculation. This type is carried along with the variable, and may impact the display:
 
+```
 Old behavior:
 
-```
 x = 15 mph in fps  => 22 fps
 x => 22 (no type shown)
-```
 
 New behavior:
 
-```
 x = 15 mph in fps  => 22 feet/sec
 x => 22 feet/sec (type is shown)
 ```
+
+### `$` includes currency symbol
+
+Previously, $ would round to 2 decimals (x.xx) but not include the symbol. This was confusing, the common case is $ means currency.
+
+```
+Old behavior: 
+$5/3 = 1.67
+
+New behavior:
+$5/3 = $1.67
+```
+
+I'm still thinking of a good shorthand for inline rounding (perhaps something like `##.##`). But the base case should be that currency symbols show up.
+
 
 ## To keep using the old version
 
