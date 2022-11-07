@@ -6,7 +6,7 @@ Goals
 Non-goals
 
 * Super-precise scientific computing. There are better tools.
-* Bulletproof parsing. You can probably trick the parser with some wild syntax. That's ok. Try to do the reasonable thing in most cases.
+* Bulletproof parsing. You can probably trick the parser with some wild syntax. That's ok. You got me.
 
 ## On being "Mostly right"
 
