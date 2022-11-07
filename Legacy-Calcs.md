@@ -22,7 +22,7 @@ x = 15 mph in fps  => 22 feet/sec
 x => 22 feet/sec (type is shown)
 ```
 
-### `$` includes currency symbol
+### Currency symbols (`$`) are included in result display
 
 Previously, $ would round to 2 decimals (x.xx) but not include the symbol. This was confusing, the common case is $ means currency.
 
