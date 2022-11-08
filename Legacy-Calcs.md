@@ -38,7 +38,7 @@ $5/3 = $1.67
 
 To round a number, use `round(5/3)`. (I'm still thinking of a good inline shorthand, perhaps `##.##`)
 
-Thinking: The least-surprising result for new users is that currency symbols are carried-through.
+Thinking: The least-surprising result for new users is that currency symbols are carried-through. Rounding is possible with `round` or setting calc settings. Using currency for rounding is a mix of purposes.
 
 ## To keep using the old version
 
