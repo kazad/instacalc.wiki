@@ -22,6 +22,8 @@ x = 15 mph in fps  => 22 feet/sec
 x => 22 feet/sec (type is shown)
 ```
 
+Thinking: m (around the globe) is meter. In finance applications, M is usually capitalized.
+
 ### Currency symbols (`$`) are included in result display
 
 Previously, $ would round to 2 decimals (x.xx) but not include the symbol. This was confusing, the common case is $ means currency.
@@ -36,7 +38,7 @@ $5/3 = $1.67
 
 To round a number, use `round(5/3)`. (I'm still thinking of a good inline shorthand, perhaps `##.##`)
 
-The "least surprising" outcome for new users is that currency symbols are carried-through.
+Thinking: The least-surprising result for new users is that currency symbols are carried-through.
 
 ## To keep using the old version
 
