@@ -39,6 +39,6 @@ In general, the default behavior should be the "least surprising" interpretation
 
 Yes, there are conversion functions (`1/2 + 1/3 as fraction` and `0xff as bin`)... but don't make people think! Just show the likely conversions they need.
 
-* If someone writes with tape measure units (`3' 4"`), they are _probably not_ creating a string. Don't let string parsing interfere with natural unit math. Display the result in the same tape measure style, but _also_ with decimal (don't make people think about the conversion!).
+* If someone writes with tape measure units (`3' 4" + 3'`), they are _probably not_ creating the string `'4" + 3'`. Don't let string parsing rules interfere with natural unit math. Display the output using the same input tape measure format, but _also_ with decimal (don't make people think about the conversion!).
 
 <img width="638" alt="Screenshot 2022-11-19 at 9 40 53 AM" src="https://user-images.githubusercontent.com/115572/202864278-73c55d7b-6871-4c07-b01e-d14b8c865fd4.png">
