@@ -17,11 +17,13 @@ Let's err on the side of being helpful. If we explain what happened, a savvy use
 
 ## On making the easy things easy
 
-In general, the default behavior should be "least surprising". Examples:
+In general, the default behavior should be the "least surprising" interpretation. Examples:
 
 * Including `$` auto-formats as currency: `$22/7 = $3.14` (rounded to cents). That's usually what people want. Allow `$$` for quick rounding without the symbol. (Earlier, `$` just did rounding, which was confusing! People wanted the sign.)
 
 * Including `%` auto-formats as percent: `50% = 50%`. Earlier, it always converted to decimal (`50% = .5`). Only convert to decimal when the percent is _used_ in a calculation: `50% * 3 = 1.75`.
+
+* Fractions like `2/3 cm` are `(2/3) cm` and not the strict `2 / (3cm)`. It's _extremely unlikely_ someone wanted inverse cm. If they do, they can write it `2 / (3 cm)` or `2/3 cm^-1`. However, if you write `x = 3cm`, then `2/x` will have units of inverse cm. Yes, yes, the "substitution" isn't the same, but it's what people expect.
 
 ## Don't make me think
 
