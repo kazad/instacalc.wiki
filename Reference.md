@@ -9,7 +9,17 @@ Full command and operator reference
 /        divide
 ^        power
 sqrt     square root
+
+()       parentheses
 ```
+
+## Variables
+```
+x = 3 
+
+
+```
+
 
 ## Scientific
 
