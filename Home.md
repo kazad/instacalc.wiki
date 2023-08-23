@@ -1,6 +1,4 @@
-Welcome to InstaCalc!
-
-The main use cases:
+InstaCalc makes calculations easy and shareable:
 
 * Quick "back of the envelope" calculations in natural language
 * Currency, unit and date/time conversions
