@@ -10,9 +10,9 @@ This is a "back of the envelope" tool. We aren't launching rockets, we want reas
 
 ## Non-goals
 
-* **High precision scientific computing.** There's a few tricks to avoid floating point issues (`.1 + .2 == .3`), but I'm not stressing it. Use wolfram alpha.
+* **High precision scientific computing.** There's a few tricks to avoid floating point issues (`.1 + .2 == .3`), but I'm not stressing the 100th digit of pi. Wolfram Alpha is better.
 
-* **Encyclopedia of rare units.** There's the major Imperial and SI units. Use Frink.
+* **Encyclopedia of rare units.** Let's aim for the major Imperial and SI units. Frink or GNU Units is better.
 
 * **Bulletproof parsing.** The parser is flexible (variable names with spaces, overriding keywords) and there's ways to trick it. That's ok -- you are only tricking yourself.
 
