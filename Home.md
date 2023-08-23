@@ -6,7 +6,7 @@ The main use cases:
 * Currency, unit and date/time conversions
 * Share/embed a link to a live calculator
 * Stress test formulas - easy to trace data flow
-* Fast budgeting / estimates using natural language
+* Fast budgeting / estimates
 
 Examples:
 
