@@ -1,0 +1,13 @@
+Full command and operator reference
+
+Arithmetic
+
+```
++        add
+-        subtract
+*        multiply
+/        divide
+^        power
+sqrt     square root
+```
+
