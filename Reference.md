@@ -1,6 +1,6 @@
 Full command and operator reference
 
-Arithmetic
+## Arithmetic
 
 ```
 +        add
@@ -10,4 +10,17 @@ Arithmetic
 ^        power
 sqrt     square root
 ```
+
+## Scientific
+
+## Units
+
+## Conversions
+
+## Currencies
+
+## Date & Time
+
+## Extra
+
 
