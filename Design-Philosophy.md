@@ -1,23 +1,30 @@
-## Goals
+## Goals: Fast, fun, mostly right
 
-* Better "back of the envelope" -- fast, fun, mostly right
-* Meet people where they are. Don't try to "educate" them on perfect syntax. Make a best-guess interpretation and explain what happened.
-* Make the easy things easy, and the hard things possible.
+This is a "back of the envelope" tool. We aren't launching rockets, we want reasonable interpretations of our inputs, fast & easy.
+
+* **Err on the side of being helpful**. If a user writes `1/2 cm`, we know they mean `0.5 cm` and not `1 / (2cm) = 0.5 cm^-1`.
+
+* **For ambiguities, pick a reasonable interpretation and tell the user**. `15 miles/hr in /min` probably means `15 miles/hr -> miles/min`, and the help text should tell you.
+
+* **Make the easy things easy, and the hard things possible.** Let people type the way they *think*, and interpret that. Don't force a human to be syntax compiler.
 
 ## Non-goals
 
-* Highly-accurate scientific computing. Encyclopedia of rare units. There are better tools.
-* Bulletproof parsing. The parser is flexible (variables with spaces, variables overriding keywords, etc.). There's ways to trick it, and that's ok.
+* **High precision scientific computing.** There's a few tricks to avoid floating point issues (`.1 + .2 == .3`), but I'm not stressing it. Use wolfram alpha.
 
-## On being "Mostly right"
+* **Encyclopedia of rare units.** There's the major Imperial and SI units. Use Frink.
 
-* Is the earth a sphere? No. It's an oblate spheroid. So is "earth == sphere" exactly true? No. Is it _mostly_ right? Yep.
+* **Bulletproof parsing.** The parser is flexible (variable names with spaces, overriding keywords) and there's ways to trick it. That's ok -- you are only tricking yourself.
 
-Let's err on the side of being helpful. If we explain what happened, a savvy user can correct things. And a non-savvy user will be _mostly_ right.
+## Idea: On being "Mostly right"
 
-## On making the easy things easy
+Is the earth a sphere? No. Strictly speaking, it's an oblate spheroid. So should is "earth == sphere" true?
 
-In general, the default behavior should be the "least surprising" interpretation. Examples:
+Let's be helpful, on the user's side. In corner cases, explain what happened, and a savvy user can infer the correct thing. And a new user will be _mostly_ right.
+
+## Idea: On making the easy things easy
+
+We should aim for the "least surprising" interpretation. Examples:
 
 * Including `$` auto-formats as currency: `$22/7 = $3.14` (rounded to cents). That's usually what people want. Allow `$$` for quick rounding without the symbol. (Earlier, `$` just did rounding, which was confusing! People wanted the sign.)
 
@@ -25,9 +32,9 @@ In general, the default behavior should be the "least surprising" interpretation
 
 * Fractions like `2/3 cm` are `(2/3) cm` and not the strict `2 / (3cm)`. It's _extremely unlikely_ someone wanted inverse cm. If they do, they can write it `2 / (3 cm)` or `2/3 cm^-1`. However, if you write `x = 3cm`, then `2/x` will have units of inverse cm. Yes, yes, the "substitution" isn't the same, but it's what people expect.
 
-## Don't make me think
+## Book: Don't make me think
 
-[Don't make me think](https://sensible.com/dont-make-me-think/) is one of the best books on usability. That simple principle helps guide some decisions:
+[Don't make me think](https://sensible.com/dont-make-me-think/) is the best usability reference I've seen. That simple principle helps shape so many decisions.
 
 * If a user types fractions `1/2 + 1/3`, show the result as a decimal _and_ fraction. (They are probably using fraction math!)
 
