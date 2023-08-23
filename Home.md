@@ -5,6 +5,7 @@ InstaCalc makes calculations easy and shareable:
 * Share/embed a link to a live calculator
 * Stress test formulas - easy to trace data flow
 * Fast budgeting / estimates / videogame calculators
+* Advanced programming & scientific calculator (SI units, trig, if/then, etc.)
 
 Examples:
 
