@@ -1,4 +1,4 @@
-Welcome to the instacalc wiki!
+Welcome to InstaCalc!
 
 The main use cases:
 
