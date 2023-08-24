@@ -2,7 +2,7 @@ A PWA (Progressive Web App) is a fast, offline-capable app built with web techno
 
 ## Desktop install (Windows/Linux/MacOS)
 
-Visit , and look for an icon to install as a PWA (Progressive Web App).
+Visit https://instacalc.com and look for an icon to install as a PWA (Progressive Web App).
 
 Examples: 
 
