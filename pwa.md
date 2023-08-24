@@ -10,8 +10,8 @@ Chrome:
 
 * At the top right of the address bar, click Install <img width="47" alt="Screenshot 2023-08-23 at 6 36 11 PM" src="https://github.com/kazad/instacalc/assets/115572/81e4a443-9f91-4893-a83a-38751823a7dd">
 
-## Mobile install
+## Mobile install (iOS/Android)
 
-Look for an "add to home screen" option:
+Open instacalc.com in your browser, and look for an "add to home screen" option:
 
 [https://web.dev/learn/pwa/installation/#ios-and-ipados-installation](https://web.dev/learn/pwa/installation/#ios-and-ipados-installation)
