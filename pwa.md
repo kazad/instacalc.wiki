@@ -2,7 +2,7 @@ A PWA (Progressive Web App) is a fast, offline-capable app built with web techno
 
 ## Desktop install (Windows/Linux/MacOS)
 
-Visit instacalc.com, and look for an icon to install as a PWA (Progressive Web App).
+Visit , and look for an icon to install as a PWA (Progressive Web App).
 
 Examples: 
 
@@ -14,6 +14,6 @@ Chrome:
 
 ## Mobile install (iOS/Android)
 
-Open instacalc.com in your browser, and look for an "add to home screen" option:
+Open https://instacalc.com in your browser, and look for an "add to home screen" option:
 
 [https://web.dev/learn/pwa/installation/#ios-and-ipados-installation](https://web.dev/learn/pwa/installation/#ios-and-ipados-installation)
