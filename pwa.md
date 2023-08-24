@@ -1,6 +1,6 @@
 A PWA (Progressive Web App) is a fast, offline-capable app built with web technologies. It offers a native-like experience and can be installed directly from a browser to your device, without needing an app store.
 
-## Desktop install
+## Desktop install (Windows/Linux/MacOS)
 
 Visit instacalc.com, and look for an icon to install as a PWA (Progressive Web App).
 
