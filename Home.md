@@ -1,11 +1,10 @@
-InstaCalc makes calculations easy and shareable:
+InstaCalc makes calculations easy and shareable.
 
-* Quick "back of the envelope" calculations in natural language
-* Currency, unit and date/time conversions
-* Share/embed a link to a live calculator
-* Stress test formulas - easy to trace data flow
-* Fast budgeting / estimates / videogame calculators
-* Advanced programming & scientific calculator (SI units, trig, if/then, etc.)
+* Solve "back of the envelope" calculations in natural language
+* Use currency, unit and date/time conversions
+* Share or embed live calculator links (no login!)
+* Stress test quick formulas with easy data tracing
+* Whip together quick budgets, sales estimates, videogame calculators
+* Deep dive with programming & scientific commands
 
-Examples:
 
