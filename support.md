@@ -1,1 +1,1 @@
-To get support, browse the reference guides in this wiki.
+To get support, browse the reference guides in this wiki or open a [discussion](https://github.com/kazad/instacalc/discussions).
