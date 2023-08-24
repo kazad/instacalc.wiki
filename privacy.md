@@ -1,0 +1,1 @@
+InstaCalc does not collect or share data with 3rd parties for commercial purposes. However, analytics (Microsoft Clarity, Google Analytics, StatCounter, etc.) are used for internal performance and debugging purposes.
