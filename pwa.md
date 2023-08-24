@@ -1,4 +1,4 @@
-A PWA (Progressive Web App) is a type of application built using web technologies but designed to offer a native app-like experience. It's fast, works offline, and can be installed directly from a browser onto your device's home screen without the need for an app store.
+A PWA (Progressive Web App) is a fast, offline-capable app built with web technologies. It offers a native-like experience and can be installed directly from a browser to your device, bypassing app stores.
 
 ## Desktop install
 
