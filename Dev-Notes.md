@@ -8,4 +8,4 @@
 
 Implied oerator precedence:
 
-* Implied multiplication tries to follow Rule A here: https://math.ucr.edu/home/baez/physics/General/binaryOps.html. In other words, `1/2 second` should be `0.5 seconds`, not `1/(2 seconds) = 0.5 Hz`.
+* Implied multiplication tries to follow Rule A here: https://math.ucr.edu/home/baez/physics/General/binaryOps.html. In other words, `1/2 second` should be `0.5 seconds`, not `1/(2 seconds) = 0.5 Hz`. Similarly, `1 / 2 (3 + 4) = (1/2)(3+4) = 3.5`.
