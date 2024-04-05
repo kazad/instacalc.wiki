@@ -46,12 +46,8 @@ You don't need to do anything. All old calcs will use the old v1 engine.
 
 ## To upgrade your calc
 
-Clone your calc (`calc title > settings gear > clone calc`). The newer version (created on/after Nov 3, 2022) will use the new engine by default. You can then keep or delete the old calc.
+Click the upgrade button below the calc.
 
 ## What about embed codes?
 
 Embeds for old calcs will work as before. New calcs will have their own embed codes, which use the new engine.
-
-## Can I just upgrade an old calc in place?
-
-Eventually -- for now, I'm focusing on getting the new version out :).
