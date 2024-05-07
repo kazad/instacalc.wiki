@@ -1,8 +1,9 @@
 General design philosophy:
 
 * Have the grammar be readable (have a grammar file, not a giant pile of recursive-descent code that hides the overall structure)
-* Make changes easy (have layers, apply new feature to appropriate layer)
+* Make changes easy (have processing layers, apply new feature to appropriate layer)
 * Make it easy to debug (have error messages at the right layer, propagated to the user)
+* Make it easy to tune (sometimes we have exceptions, like `1/2 cm = 0.5 cm`. Make it easy to add exceptions when this happens.
 
 AI-generated diagram / description from the source code:
 
