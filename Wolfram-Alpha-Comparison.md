@@ -8,7 +8,7 @@ Wolram Alpha is the gold standard for most unit processing. Sometimes, though, i
 
 ## Dates
 
-<img height="400" src="https://github.com/kazad/instacalc/assets/115572/9453cf9c-dd0f-4084-a0cc-2ef33cb9b322">
+<img src="https://github.com/kazad/instacalc/assets/115572/9453cf9c-dd0f-4084-a0cc-2ef33cb9b322">
 
 ## Terabyte
 
