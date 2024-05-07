@@ -1,3 +1,5 @@
+Demo: https://instacalc.com/57432
+
 |Name of formatter|Description|Example|
 |--- |--- |--- |
 |percent, pct, %|Formats the result as a percentage|.666 as percent = 66.6%|
