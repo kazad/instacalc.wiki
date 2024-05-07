@@ -1,4 +1,4 @@
-Wolram Alpha is the gold standard for most unit processing. Sometimes, though, it doesn't do what I mean. These examples are currently handled by InstaCalc.
+Wolram Alpha is the gold standard for most unit processing. Sometimes, though, it doesn't do what I mean. These examples are currently handled by InstaCalc: https://instacalc.com/57433
 
 ## Cents per mile, dollars per mile
 
