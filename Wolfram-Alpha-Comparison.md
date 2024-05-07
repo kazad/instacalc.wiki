@@ -28,7 +28,7 @@ Wolram Alpha is the gold standard for most unit processing. Sometimes, though, i
 
 ## Simple conversion
 
-<img height="400" src="https://github.com/kazad/instacalc/assets/115572/2406e7f5-b4fa-4d07-b5b9-5debedb1fd9f">
+<img src="https://github.com/kazad/instacalc/assets/115572/2406e7f5-b4fa-4d07-b5b9-5debedb1fd9f">
 
 ## "Foot" as anatomy, not unit
 
