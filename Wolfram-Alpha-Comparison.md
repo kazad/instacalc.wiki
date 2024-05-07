@@ -98,10 +98,6 @@ In instacalc:
 
 <img width="827" alt="Screenshot 2023-08-11 at 12 10 47 PM" src="https://github.com/kazad/instacalc/assets/115572/2c951316-9e1c-4f91-8ff2-1c3ce08aa66d">
 
-
 ## Natural division rate
 
 <img width="877" alt="Screenshot 2023-08-21 at 8 37 39 PM" src="https://github.com/kazad/instacalc/assets/115572/b7fd2c4c-b3d5-49b2-a647-32fc14bb2eef">
-
-
-## 
