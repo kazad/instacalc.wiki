@@ -10,8 +10,8 @@
 |roman numeral, roman|Formats the result as a Roman numeral|255 as roman = CCLV|
 |scientific, sci|Formats the result in scientific notation|1234 as scientific = 1.234e3|
 |engineering, eng|Formats the result in engineering notation|12345 as engineering = 12.345e3|
-|SI|Finds best SI unit| 15 kg m/s^2 as si = 15 newton|
-|SIbase|Separates into base SI units| 15 newton -> sibase = 15 kg m/s^2|
+|SI|Combines primitive units into best compound SI unit| 15 kg m/s^2 as si = 15 newton|
+|SIbase|Separates compound unit into primitive SI units| 15 newton -> sibase = 15 kg m/s^2|
 |finance, money|Formats the result in financial notation (K/M/B)|1234567 as finance = 1.23M|
 |scaled|Scales the result to the best unit|1234567 meters as scaled = 1.23 Mm|
 |unit|Extracts unit from result | 12 cm as unit = 1 cm|
