@@ -19,6 +19,5 @@
 |nearest X|Rounds the result to the nearest X|1234567 as nearest 100000 = 1200000|
 |N decimal places|Rounds the result to N decimal places|1.2345 as 2 decimal places = 1.23|
 |tape measure, tape|Formats the result as a tape measure (feet and inches)|1.5 feet as tape = 1' 6"|
-|time_compact|Formats a time result in compact format (HH:MM:SS)|3661 seconds as time_compact = 01:01:01|
-|time_units|Formats a time result in unit format (Xh Ym Zs)|3661 seconds as time_units = 1h 1m 1s|
+|time|Formats a time result in unit format (Xh Ym Zs)|3661 seconds as time_units = 1h 1m 1s|
 |noformat|Removes any formatting from the result|1.23 as finance as noformat = 1.23|
