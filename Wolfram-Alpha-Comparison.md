@@ -76,7 +76,7 @@ Google does it:
 
 ## GB as island
 
-<img height="400" src="https://github.com/kazad/instacalc/assets/115572/45f32099-47bd-4b3b-9271-0c52e23b57c7">
+<img src="https://github.com/kazad/instacalc/assets/115572/45f32099-47bd-4b3b-9271-0c52e23b57c7">
 
 ## Natural rates
 
