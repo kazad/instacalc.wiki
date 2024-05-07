@@ -16,7 +16,7 @@ Wolram Alpha is the gold standard for most unit processing. Sometimes, though, i
 
 ## Natural unit ratios
 
-<img height="400" alt="Screenshot 2024-04-02 at 2 17 32 PM" src="https://github.com/kazad/instacalc/assets/115572/b4b54e6d-48cd-4cdc-a148-0be9b04e546a">
+<img alt="Screenshot 2024-04-02 at 2 17 32 PM" src="https://github.com/kazad/instacalc/assets/115572/b4b54e6d-48cd-4cdc-a148-0be9b04e546a">
 
 ## Natural units
 
