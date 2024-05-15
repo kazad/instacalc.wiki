@@ -6,6 +6,6 @@ Proposed solution:
 - Login (to iOS layer) using Firebase Auth Library
 - Get auth token
 - Send auth token to WkWebView
-- WKWebView sends API request to exchange that token (with iOS audience) for a new custom token
+- WKWebView sends API request to backend, to exchange that token (with iOS audience) for a new custom token
 - Login to WKWebView using a custom token
 
