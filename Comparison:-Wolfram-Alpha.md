@@ -95,3 +95,7 @@ Google does it:
 ## Natural division rate
 
 <img alt="Screenshot 2023-08-21 at 8 37 39 PM" src="https://github.com/kazad/instacalc/assets/115572/b7fd2c4c-b3d5-49b2-a647-32fc14bb2eef">
+
+## Added conversions
+
+![image](https://github.com/kazad/instacalc/assets/115572/8f4aaa61-9a0f-4292-9972-d30cda30aa6f)
