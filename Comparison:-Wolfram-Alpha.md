@@ -104,3 +104,6 @@ Google does it:
 
 ![image](https://github.com/kazad/instacalc/assets/115572/bec29b4f-e150-4633-91de-860aef8e31cd)
 
+![image](https://github.com/kazad/instacalc/assets/115572/ffa62d63-eaec-46c6-9186-63eee7c614a1)
+
+
