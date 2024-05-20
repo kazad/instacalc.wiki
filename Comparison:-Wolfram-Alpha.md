@@ -99,3 +99,8 @@ Google does it:
 ## Added conversions
 
 ![image](https://github.com/kazad/instacalc/assets/115572/8f4aaa61-9a0f-4292-9972-d30cda30aa6f)
+
+## Hours Until 2000
+
+![image](https://github.com/kazad/instacalc/assets/115572/bec29b4f-e150-4633-91de-860aef8e31cd)
+
