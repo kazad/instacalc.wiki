@@ -7,8 +7,6 @@ General design philosophy:
 
 AI-generated diagram / description from the source code:
 
-<img src="https://www.mermaidchart.com/raw/d7832a0d-1aa7-47ec-b093-b0eec5f2fc20?theme=light&version=v0.1&format=svg"></img>
-
 This diagram shows the main stages of the InstaCalc parser and the key steps within each stage:
 
 Preprocessing: The input string undergoes several preprocessing steps, including:
@@ -33,3 +31,42 @@ Evaluation: The expression tree is evaluated, handling unit conversions, resolvi
 Postprocessing: The evaluation result is formatted, an output message is generated, and processing details are logged.
 
 Output Result: The final result is returned as the output of the InstaCalc parser.
+
+
+----
+```mermaid
+graph TD
+    A[Input String] --> B{Preprocessing}
+    B --> C{Lexical Analysis}
+    C --> D{Parsing}
+    D --> E{Evaluation}
+    E --> F{Postprocessing}
+    F --> G[Output Result]
+
+    B --> |First Filter| B1[Apply First Filter]
+    B1 --> B2[Extract Comments]
+    B2 --> B3[Process Currency and Strings]
+    B3 --> B4[Process Symbols]
+    B4 --> B5[Process X to Multiply]
+    B5 --> B6[Process Function with Exponent]
+    B6 --> B7[Process Unit Type Before Number]
+    B7 --> B8[Process Chain of Units]
+    B8 --> B9[Process Conversion At Order]
+    B9 --> B10[Process Plain English Numbers]
+    B10 --> B11[Replace Strings]
+
+    C --> C1[Tokenize Input]
+    C1 --> C2[Filter Whitespace Tokens]
+
+    D --> D1[Parse Calculation Object]
+    D1 --> D2[Evaluate Calculation Object]
+
+    E --> E1[Evaluate Expression Tree]
+    E1 --> E2[Handle Unit Conversions]
+    E2 --> E3[Resolve Variable References]
+    E3 --> E4[Apply Functions]
+
+    F --> F1[Format Result]
+    F1 --> F2[Generate Output Message]
+    F2 --> F3[Log Processing Details]
+```
