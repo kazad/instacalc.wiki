@@ -11,7 +11,7 @@ The general steps are:
 
 * Parsing: Tokenize the string (moo), use NearleyJS grammar to create an AST (abstract syntax tree)
 
-* Eval: Walk the AST and execute operations, conversions, set/resolve variables, apply functions, etc., returning a final result.
+* Eval: Walk the AST and execute operations, set/resolve variables, apply functions, etc., returning a final result.
 
 * Postprocessing: Format result, prepare output message and log details
 
