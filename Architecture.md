@@ -39,15 +39,19 @@ flowchart LR
 
     markdown1["Preprocess"]
     
-    details1["`Symbols
-    L1 Regex
+    details1["`L1 Regex
     CurrencyAndStrings
+    Symbols
+    L2 Regex
     XToMultiply
-    Unicode
-    Prefix Regex
+    Unicode & invisible chars
+    L3 Regex
+    Identifiers
+    XToMultiply (again)
     `"]
 
 details1a["`
+    Prefix Regex
     Plain English Ops
     In As Keyword
     L4 Regex
