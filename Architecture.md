@@ -54,7 +54,7 @@ details1b["`
 
     markdown1 --> details1 --> details1a --> details1b
 
-    markdown2["Parse"] --> NearleyJSGrammar
+    markdown2["Parse"] --> NearleyJSGrammar --> AST
 
     markdown3["Eval"] --> IC.eval --> SimpleStringFallback
 
