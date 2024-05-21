@@ -35,6 +35,49 @@ Output Result: The final result is returned as the output of the InstaCalc parse
 
 ----
 ```mermaid
+flowchart LR
+
+    markdown1["Preprocess"]
+    
+    details1["`symbols
+    L1 Regex
+    CurrencyAndStrings
+    XToMultiply
+    Unicode
+    Prefix Regex
+    `"]
+
+details1a["`
+    Plain English Ops
+    In As Keyword
+    L4 Regex
+    L5 Regex
+    Paren Unit Expressions
+    Plain English Numbers
+    Function with Exponent
+    `"]
+
+details1b["`
+    Final Currencies
+    Unit Type before Number
+    Chain of Added Units
+    Conversion At Order
+    Dash Unit Separator
+    Replace Strings
+    `"]
+
+    markdown1 --> details1 --> details1a --> details1b
+
+    markdown2["Parse"] --> NearleyJSGrammar
+
+    markdown3["Eval"] --> IC.eval --> SimpleStringFallback
+
+    markdown4["Postprocess"] --> markdown["Prepare result object"]
+```
+
+
+
+```mermaid
 graph TD
     A[Input String] --> B{Preprocessing}
     B --> C{Lexical Analysis}
