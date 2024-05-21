@@ -1,37 +1,19 @@
 General design philosophy:
 
-* Have the grammar be readable (have a grammar file, not a giant pile of recursive-descent code that hides the overall structure)
-* Make changes easy (have processing layers, apply new feature to appropriate layer)
-* Make it easy to debug (have error messages at the right layer, propagated to the user)
-* Make it easy to tune (sometimes we have exceptions, like `1/2 cm = 0.5 cm`. Make it easy to add exceptions when this happens.
+* Readable grammar (1 page-ish), not a giant ball of recursive-descent code
+* Easy to change (add feature to right processing layer)
+* Easy to debug (error messages at top-level processing, vs. in grammar)
+* Easy to tweak / add exceptions (like `1/2 cm = 0.5 cm`). The grammar is fixed, pre-processors aren't.
 
-AI-generated diagram / description from the source code:
+The general steps are:
 
-This diagram shows the main stages of the InstaCalc parser and the key steps within each stage:
+* Preprocessing: Hammer input string into something the grammar can use. Add non-standard features here.
 
-Preprocessing: The input string undergoes several preprocessing steps, including:
+* Parsing: Tokenize the string (moo), use NearleyJS grammar to create an AST
 
-- Extracting comments
-- Processing currency and strings
-- Processing symbols
-- Converting 'x' to multiplication
-- Processing functions with exponents
-- Processing unit types before numbers
-- Processing chains of units
-- Processing conversion order
-- Processing plain English numbers
-- Replacing strings
+* Eval: Walk the AST: handle operations, conversions, set/resolve variables, apply functions, etc. nces, and applying functions.
 
-Lexical Analysis: The preprocessed input is tokenized, and whitespace tokens are filtered out.
-
-Parsing: The tokens are parsed into a calculation object, which is then evaluated.
-
-Evaluation: The expression tree is evaluated, handling unit conversions, resolving variable references, and applying functions.
-
-Postprocessing: The evaluation result is formatted, an output message is generated, and processing details are logged.
-
-Output Result: The final result is returned as the output of the InstaCalc parser.
-
+* Postprocessing: Format result, prepare output message and log details
 
 ----
 ```mermaid
