@@ -64,7 +64,6 @@ details1b["`
 <details>
   <summary>Older diagram</summary>
   
-
 ```mermaid
 graph TD
     A[Input String] --> B{Preprocessing}
@@ -101,4 +100,5 @@ graph TD
     F1 --> F2[Generate Output Message]
     F2 --> F3[Log Processing Details]
 ```
+
 </details>
