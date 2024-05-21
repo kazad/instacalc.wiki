@@ -7,7 +7,7 @@ General design philosophy:
 
 The general steps are:
 
-* Preprocessing: Hammer input string into something the grammar can use. Add non-standard features here.
+* Preprocessing: Hammer input string into something the grammar can use. Implement syntax features beyond the base grammar.
 
 * Parsing: Tokenize the string (moo), use NearleyJS grammar to create an AST
 
