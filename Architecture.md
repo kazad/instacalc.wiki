@@ -58,7 +58,7 @@ details1b["`
 
     markdown3["Eval(AST)"] --> IC.eval --> SimpleStringFallback --> EvalResult
 
-    markdown4["Postprocess(EvalResult)"] --> markdown["Prepare result object"]
+    markdown4["Postprocess(EvalResult)"] --> markdown["Final Result object (logs, etc.)"]
 ```
 
 
