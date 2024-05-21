@@ -19,7 +19,7 @@ The general steps are:
 ```mermaid
 flowchart LR
 
-    markdown1["Preprocess(string)"]
+    markdown1["Preprocess(input)"]
     
     details1["`L1 Regex
     CurrencyAndStrings
@@ -52,9 +52,9 @@ details1b["`
     Replace Strings
     `"]
 
-    markdown1 --> details1 --> details1a --> details1b --> ProcessedString
+    markdown1 --> details1 --> details1a --> details1b --> ProcessedStr
 
-    markdown2["Parse(ProcessedStringing)"] --> NearleyJSGrammar --> AST
+    markdown2["Parse(ProcessedStr)"] --> NearleyJSGrammar --> AST
 
     markdown3["Eval(AST)"] --> IC.eval --> SimpleStringFallback --> EvalResult
 
