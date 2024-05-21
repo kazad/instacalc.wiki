@@ -9,7 +9,7 @@ The general steps are:
 
 * Preprocessing: Hammer input string into something the grammar can use. Implement syntax features beyond the base grammar.
 
-* Parsing: Tokenize the string (moo), use NearleyJS grammar to create an AST
+* Parsing: Tokenize the string (moo), use NearleyJS grammar to create an AST (abstract syntax tree)
 
 * Eval: Walk the AST: handle operations, conversions, set/resolve variables, apply functions, etc. nces, and applying functions.
 
