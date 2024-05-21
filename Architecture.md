@@ -1,9 +1,9 @@
 General design philosophy:
 
 * Readable grammar (1 page-ish), not a giant ball of recursive-descent code
-* Easy to change (add feature to right processing layer)
-* Easy to debug (error messages at top-level processing, vs. in grammar)
-* Easy to tweak / add exceptions (like `1/2 cm = 0.5 cm`). The grammar is fixed, pre-processors aren't.
+* Easy to add features (make a new processing layer, vs. changing raw grammar)
+* Easy to debug (error messages happen in layer, vs. grammar; easy to disable a single layer)
+* Easy to tweak (like `1/2 cm = 0.5 cm` not `1 / (2cm)`). The pre-processors are flexible and context-aware.
 
 The general steps are:
 
