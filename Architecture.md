@@ -39,7 +39,7 @@ flowchart LR
 
     markdown1["Preprocess"]
     
-    details1["`symbols
+    details1["`Symbols
     L1 Regex
     CurrencyAndStrings
     XToMultiply
