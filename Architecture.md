@@ -61,7 +61,9 @@ details1b["`
     markdown4["Postprocess(EvalResult)"] --> markdown["Final Result object (logs, etc.)"]
 ```
 
-
+<details>
+  <summary>Older diagram</summary>
+  
 
 ```mermaid
 graph TD
@@ -99,3 +101,4 @@ graph TD
     F1 --> F2[Generate Output Message]
     F2 --> F3[Log Processing Details]
 ```
+</details>
