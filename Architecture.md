@@ -2,7 +2,7 @@ General design philosophy:
 
 * Readable lexer and grammar (~500 LOC), not a giant pile of code (example: [JSON parser code](https://github.com/douglascrockford/JSON-js/blob/master/json2.js) vs [grammar](https://github.com/kach/nearley/blob/master/examples/json.ne))
 * Easy to add features (like `1/2 cm = 0.5 cm` not `1 / (2cm)`). The grammar is fairly static, the preprocessors are flexible and context-aware. 
-* Easy to debug (preprocessors can bubble errors, easy to set breakpoints and disable vs. grammar features)
+* Easy to debug (preprocessors can log errors/set breakpoints/be disabled)
 
 The general steps are:
 
