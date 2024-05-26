@@ -1,20 +1,22 @@
-## Goals: Fast, fun, mostly right
+## Goals
 
-This is a "back of the envelope" tool. We aren't launching rockets, we want reasonable interpretations of our inputs, fast & easy.
+Instacalc is a back of the envelope tool: fast, easy, mostly-right.
 
-* **Err on the side of being helpful**. If a user writes `1/2 cm`, we know they mean `0.5 cm` and not `1 / (2cm) = 0.5 cm^-1`.
+* **Be helpful**. Assume `1/2 cm` means `0.5 cm` and not the syntactically literal `1 / (2cm)` (inverse cm).
 
-* **For ambiguities, pick a reasonable interpretation and tell the user**. `15 miles/hr in /min` probably means `15 miles/hr -> miles/min`, and the help text should tell you.
+* **Make guesses, explain assumptions**. `15 miles/hr in /min` implies `15 miles/hr -> miles/min`. Don't error, tell the user what happened.
 
-* **Make the easy things easy, and the hard things possible.** Let people type the way they *think*, and interpret that. Don't force a human to be syntax compiler.
+* **User syntax is right**. Let people type the way they *think it should be* and interpret that. Don't force humans to conform to syntax.
 
 ## Non-goals
 
-* **High precision scientific computing.** There's a few tricks to avoid floating point issues (`.1 + .2 == .3`), but I'm not stressing the 100th digit of pi. Wolfram Alpha is better.
+* **High precision scientific computing.** I try to avoid precision issues (`.1 + .2 == .3`) but we're not calculating the 1000th digit of pi. Try wolfram alpha.
 
-* **Encyclopedia of rare units.** Let's aim for the major Imperial and SI units. Frink or GNU Units is better.
+* **Encyclopedia of arcane units.** Let's get the basic imperial, SI units, currencies, dates, etc. Frink or GNU Units is more complete.
 
-* **Bulletproof parsing.** The parser is flexible (variable names with spaces, overriding keywords) and there's ways to trick it. That's ok -- you are only tricking yourself.
+* **Bulletproof parsing.** The parser has layers of processing (names with spaces, overriding keywords), and can be tricked. That's ok.
+
+* **Lots of data**. At some point, you want Excel. Around 50-100 rows and it's still pretty usable. (Some users have several hundred.)
 
 ## Idea: On being "Mostly right"
 
