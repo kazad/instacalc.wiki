@@ -57,6 +57,9 @@ Overall, I do love the clean look. I experimented with a "instacalc + scratchpad
 
 Spreadsheets are the big-boy number crunching tool.
 
+<img src="https://github.com/kazad/instacalc/assets/115572/2c78a14d-bb3a-4396-ae90-87a7223befd0" height=200 />
+
+
 Like: Very powerful, well, known
 
 Drawback: Intimidating for most users. Thousands of 1-inch wide cells. Tiny fonts. Difficult syntax (no commas in numbers!). Feels formal and stodgy. Difficult sharing/embedding (possible, but a pain -- want anonymous).
