@@ -11,6 +11,14 @@ Instacalc hits my personal sweet spot for a calculation tool:
 
 A few thoughts on finding the best tool for the job...
 
+| Tool                     | Features   | Ease of Use |
+|--------------------------|------------|-------------|
+| Basic Calculators        | Low        | High        |
+| Instacalc                | Med/High   | Med/High    |
+| Text-based Scratchpads   | Medium     | Med/High    |
+| Spreadsheets             | High       | Low         |
+| Programming Tools        | High       | Low         |
+
 ## Basic: Calculators
 <img src="https://github.com/kazad/instacalc/assets/115572/f9582570-6020-48cb-988d-2553274f2ae6" height="200">
 
@@ -48,7 +56,7 @@ $$(r1 * r2)/((r1 * r2) + r3*(1-r1)) * 100      = 7.76 %
 
 I want to let people play with the variables without seeing the gnarly formula (they can click to expand it).
 
-* Feature-limited: Most scratchpad tools have a limited syntax (or are built on MathJS) without the power I wanted.
+* Feature-limited: Most scratchpad tools have a limited syntax (or are built on MathJS) without the full power I wanted (see: [Wolfram Alpha compare](https://github.com/kazad/instacalc/wiki/Comparison:-Wolfram-Alpha)).
 
 * Desktop apps make it difficult to share or embed (some are web-based)
 
