@@ -14,19 +14,17 @@ A few thoughts on finding the best tool for the job...
 Ah, the old trusty calculator.
 
 * Likes: Simple, easy to read, familiar, preinstalled
-* Wishlist: Does one-time calculations, but not typos/previous results/multi-step calculations. Hard to share editable version with thought process, just copy-paste result.
+* Wishlist: Made for one-time calculations, but not typos/previous results/multi-step calculations. Hard to share editable version with thought process, just copy-paste result.
 
-I still reach for this when I need a quick number crunch.
+I still reach for this when I need a single one-off result.
 
 ## Intermediate: Text-based calc scratchpads
-
-Soulver, Numi, etc. have a text-first approach.
 
 <img src="https://github.com/kazad/instacalc/assets/115572/79c37494-69a9-49ab-9868-634695a7ac58" height="200">
 
 <img src="https://github.com/kazad/instacalc/assets/115572/03a4cbf4-6dcc-404e-9830-07a61819309d" height="200">
 
-The mental model is you are writing text, with calculations added. Instacalc is more like a spreadsheet: you are crunching numbers, with text added.
+Soulver, Numi, etc. have a text-first approach: you have a text file, with calculations sprinkled in. Instacalc is more like a spreadsheet: you have separate cells, with text possibly added.
 
 * Likes: Simple to edit, copy/paste multiple lines, minimalist UI
 * Wishlist: Hard to separate editable variables from gnarly computed results:
