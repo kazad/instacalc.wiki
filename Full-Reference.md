@@ -131,6 +131,38 @@ Row formatting
 100 cm as tape measure          = 3' 3 3/8"
 ```
 
+### [Other number features](https://instacalc.com/50013)
+
+```
+random                     = 0.82876105
+random(10)                 = 7.89385073
+round(3.51)                = 4
+roundup(3.01)              = 4
+rounddown(3.99)            = 3
+abs(-2)                    = 2
+3!                         = 6
+sum(r6:r7)                 = 8
+max(r3:r7)                 = 6
+average(r3:r7)             = 3.8
+
+fractions and decimal
+1/2 + 1/3 as fraction      = 5/6
+pi as fraction             = 355/113
+
+percentages
+15% of 200                 = 30
+15% off 200                = 170 (discount)
+15 as a % of 200           = 7.5%
+
+greek letter shortcuts (\pi), superscript exponents
+r = 2                      = 2
+πr²                        = 12.56637061
+
+plain english
+fifteen plus five          = 20
+15 squared                 = 225
+```
+
 ### [Programming](https://instacalc.com/50008)
 
 ```
