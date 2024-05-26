@@ -679,3 +679,26 @@ Demo: https://instacalc.com/57432
     "\u03C6": "(PHI)",
     "\u03C4": "(TAU)",
 ```
+
+### Currency shorthand
+
+```
+yen: "(JPY, Japanese Yen)",
+    euro: "(EUR, Euro)",
+    yuan: "(CNY, Chinese Yuan)",
+    rupee: "(INR, Indian Rupee)",
+    peso: "(MXN, Mexican Peso)",
+    ruble: "(RUB, Russian Ruble)",
+    ringgit: "(MYR, Malaysian Ringgit)",
+    won: "(KRW, South Korean Won)",
+    loonie: "(CAD, Canadian Dollar)",
+    aussie: "(AUD, Australian Dollar)",
+    baht: "(THB, Thai Baht)",
+    dirham: "(AED, United Arab Emirates Dirham)",
+    lira: "(TRY, Turkish Lira)",
+    riyal: "(SAR, Saudi Riyal)",
+    lev: "(BGN, Bulgarian Lev)",
+    zloty: "(PLN, Polish Zloty)",
+    krona: "(SEK, Swedish Krona)",
+    franc: "(CHF, Swiss Franc)",
+```
