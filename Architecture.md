@@ -14,6 +14,8 @@ The general steps are:
 
 * Postprocessing: Format result, prepare output message and log details
 
+In the [test suite](https://instacalc.com/src/grammar/) you can inspect the parse for any input.
+
 ----
 ```mermaid
 flowchart LR
