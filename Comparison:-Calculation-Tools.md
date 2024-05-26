@@ -77,4 +77,7 @@ Drawback: Intimidating for most users. Thousands of 1-inch wide cells. Tiny font
 
 ## Advanced: Programming tools (Frink, JS)
 
-Frink and JS/Python REPLs can work for calculation, but they are programming languages, and too difficult for the average user.
+<img src="https://github.com/kazad/instacalc/assets/115572/f498d85a-4ea5-4d0f-8573-1ddd1d71912b" height="250">
+
+
+Frink and JS/Python REPLs can work for quick calculations, but they are programming languages, and too difficult for the average user.
