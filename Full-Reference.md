@@ -163,13 +163,33 @@ fifteen plus five          = 20
 15 squared                 = 225
 ```
 
+### [Scientific (Trig, logs, etc.)](https://instacalc.com/50007)
+
+```
+PI                 = 3.14159265 constants
+E                  = 2.71828183
+
+sin(30)            = 0.5 degrees
+sin(PI/4 rad)      = 0.70710678 radians
+exp(2)             = 7.3890561 e^x
+E^2                = 7.3890561 alternative
+ln(2)              = 0.69314718 "ln" is natural log
+log(2)             = 0.30103 "log" is base 10
+log_2(16)          = 4 "log_2" is log base 2
+
+x = 3              = 3
+log_x(100)         = 4.19180655 use any base you like
+6.022e23           = 6.022e23 scientific notation
+```
+
 ### [Programming](https://instacalc.com/50008)
 
 ```
 hex and binary
 0xff                                                  = 0x00ff
 0b1001                                                = 0b00001001
-hex(255)                                              = 0x00ff
+255 as hex                                            = 0x00ff conversion-style
+hex(255)                                              = 0x00ff function-style
 bin(9)                                                = 0b00001001
 15 mod 2                                              = 1
 
@@ -196,25 +216,6 @@ if (x >= 3) {"at least as big"} else {"smaller"}      = at least as big
 y = x + 3; y + 10                                     = 16 multiple statements
 ```
 
-### [Scientific (Trig, logs, etc.)](https://instacalc.com/50007)
-
-```
-PI                 = 3.14159265 constants
-E                  = 2.71828183
-
-sin(30)            = 0.5 degrees
-sin(PI/4 rad)      = 0.70710678 radians
-exp(2)             = 7.3890561 e^x
-E^2                = 7.3890561 alternative
-ln(2)              = 0.69314718 "ln" is natural log
-log(2)             = 0.30103 "log" is base 10
-log_2(16)          = 4 "log_2" is log base 2
-
-x = 3              = 3
-log_x(100)         = 4.19180655 use any base you like
-6.022e23           = 6.022e23 scientific notation
-```
-
 ### [Computer Units](https://instacalc.com/57488)
 
 ```
@@ -231,4 +232,56 @@ operations
 
 Hz (cycles/sec)
 15 Ghz * 10 bytes/cycle in MB      = 143,051.1475 MB/sec
+```
+
+### [Excel Financial Functions](https://instacalc.com/56788)
+
+```
+loan: 5% interest, 120 payments (10 years x 12 mo), 100k current value
+PMT(5%/12, 10 * 12, 100k)                                         = -1,060.66
+payment ending with positive 50k cash balance
+PMT(5%/12, 10 * 12, 100k, 50k)                                    = -1,382.65
+
+use friendly inline conversions
+PMT(5% per year in per month, 10 years in months, 100k, 50k)      = -1,382.65
+
+IRR(-70k, 12k, 15k, 18k, 21k, 26k)                                = 8.6631%
+RATE(4*12, -200, 8000)                                            = 0.7701%
+IPMT(10%/12, 1, 3*12, 8k)                                         = -66.67
+PPMT(10%/12, 1, 2*12, 2k)                                         = -75.62
+NPER(12% / 12, -100, -1k, 10k, 1)                                 = 59.67386567
+ISPMT(10%/4, 1, 12*4, 10000)                                      = -244.79
+PV(8%/12, 12*20, 500)                                             = -59,777.15
+
+-1k                                                               = -1,000
+1.1k                                                              = 1,100
+2k                                                                = 2,000
+NPV(10%, r17:r19)                                                 = 1,502.63
+```
+
+
+### [Excel Stats Functions](https://instacalc.com/56789)
+
+```
+1                           = 1
+2                           = 2
+3                           = 3
+4                           = 4
+5                           = 5
+
+sum(r1:r5)                  = 15
+product(r1:r5)              = 120
+avg(r1:r5)                  = 3 or mean()
+mode(r1:r5)                 = 5
+max(r1:r5)                  = 5
+min(r1:r5)                  = 1
+
+var(r1:r5)                  = 2
+stddev(r1:r5)               = 1.41421356
+range(r1:r5)                = 4
+count(r1:r5)                = 5
+percentile(r1:r5, 20%)      = 1.8
+
+COMBINATION(10, 2)          = 45 or COMBIN
+PERMUTATION(10, 2)          = 90 or PERMUT
 ```
