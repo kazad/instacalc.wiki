@@ -98,3 +98,35 @@ Construction / Tape Measure
 3' 4" x 2                                          = 6' 8"
 180 cm as tape measure                             = 5' 10 55/64"
 ```
+
+### Cell and Row formatting
+
+```
+Currency formatting
+$5 / 3                          = $1.67
+
+Add comment with double backslash
+30 + 40                         = 70 new total
+
+Click result to toggle row
+Variables get textboxes
+x =10                           = 10
+calculations (like 1 + 2) get hidden
+1 + 2                           = 3
+comments get hidden
+
+Row formatting
+0x123 as decimal                = 291
+.15 as percent                  = 15%
+.15 as fraction                 = 3/20
+.15 as fraction over 5          = 1/5
+15000 as money                  = 15K
+15000 as scientific             = 1.5e4
+15000 as engineering            = 15e3
+3.5 inches as tape measure      = 3 1/2"
+100 as hex                      = 0x0064
+100 as bin                      = 0b01100100
+100 cm as value                 = 100
+100 cm as unit                  = 1 cm
+100 cm as tape measure          = 3' 3 3/8"
+```
