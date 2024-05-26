@@ -683,7 +683,7 @@ Demo: https://instacalc.com/57432
 ### Currency shorthand
 
 ```
-yen: "(JPY, Japanese Yen)",
+    yen: "(JPY, Japanese Yen)",
     euro: "(EUR, Euro)",
     yuan: "(CNY, Chinese Yuan)",
     rupee: "(INR, Indian Rupee)",
@@ -701,4 +701,204 @@ yen: "(JPY, Japanese Yen)",
     zloty: "(PLN, Polish Zloty)",
     krona: "(SEK, Swedish Krona)",
     franc: "(CHF, Swiss Franc)",
+```
+
+### Symbol insertion: "\symbol", like `\Alpha`
+
+```
+    // operators - https://www.classe.cornell.edu/~dms79/LectureNotes/formulae/list-of-math-symbols-extended.htm 
+    plus: "\u002B",
+    minus: "\u2212",
+    times: "\u00D7",
+    mult: "\u00D7",
+    div: "\u00F7",
+
+    lt: "<",
+    gt: ">",
+    ne: "≠",
+    "!=": "≠",
+    eq: "=",
+    le: "≤",
+    "<=": "≤",
+    ge: "≥",
+    ">=": "≥",
+
+    root: "\u221A",
+    sqrt: "\u221A",
+    cbrt: "\u221B",
+
+    // exponents
+    "0": "\u2070",
+    "1": "\u00B9", // ¹
+    "2": "\u00B2", // ² 
+    "3": "\u00B3", // ³ 
+    "4": "\u2074",
+    "5": "\u2075",
+    "6": "\u2076",
+    "7": "\u2077",
+    "8": "\u2078",
+    "9": "\u2079",
+
+    // neg exponents
+    "-0": "\u207B\u2070",
+    "-1": "\u207B\u00B9", // ¹
+    "-2": "\u207B\u00B2", // ² 
+    "-3": "\u207B\u00B3", // ³ 
+    "-4": "\u207B\u2074",
+    "-5": "\u207B\u2075",
+    "-6": "\u207B\u2076",
+    "-7": "\u207B\u2077",
+    "-8": "\u207B\u2078",
+    "-9": "\u207B\u2079",
+
+    // subscripts
+    "_0": "\u2080",
+    "_1": "\u2081",
+    "_2": "\u2082",
+    "_3": "\u2083",
+    "_4": "\u2084",
+    "_5": "\u2085",
+    "_6": "\u2086",
+    "_7": "\u2087",
+    "_8": "\u2088",
+    "_9": "\u2089",
+
+    // latex symbols
+    dot: "·",
+    bullet: "\u2022",
+    cdot: "·",
+    deg: "\u00B0",
+
+    // calc symbols
+    del: "∂",
+    partial: "∂",
+    grad: "∇",
+    nabla: "∇",
+    angle: "∠",
+    triangle: "△",
+    star: "★",
+    sum: "\u03A3", // sigma
+    int: "∫",
+    oint: "∮",
+    prop: "∝",
+    propto: "∝",
+    approx: "≈",
+
+    // greeks - http://www.javascripter.net/faq/greekletters.htm
+    Alpha: "\u0391", // Α,
+    Beta: "\u0392", // Β,
+    Gamma: "\u0393", // Γ,
+    Delta: "\u0394", // Δ,
+    Epsilon: "\u0395", // Ε,
+    Zeta: "\u0396", // Ζ,
+    Eta: "\u0397", // Η,
+    Theta: "\u0398", // Θ,
+    Iota: "\u0399", // Ι,
+    Kappa: "\u039A", // Κ,
+    Lambda: "\u039B", // Λ,
+    Mu: "\u039C", // Μ,
+    Nu: "\u039D", // Ν,
+    Xi: "\u039E", // Ξ,
+    Omicron: "\u039F", // Ο,
+    Pi: "\u03A0", // Π,
+    Rho: "\u03A1", // Ρ,
+    Sigma: "\u03A3", // Σ,
+    Tau: "\u03A4", // Τ,
+    Upsilon: "\u03A5", // Υ,
+    upsih: "\u03D2", // ϒ,
+    Phi: "\u03A6", // Φ,
+    Chi: "\u03A7", // Χ,
+    Psi: "\u03A8", // Ψ,
+    Omega: "\u03A9", // Ω,
+    alpha: "\u03B1", // α,
+    beta: "\u03B2", // β,
+    gamma: "\u03B3", // γ,
+    delta: "\u03B4", // δ,
+    epsilon: "\u03B5", // ε,
+    zeta: "\u03B6", // ζ,
+    eta: "\u03B7", // η,
+    theta: "\u03B8", // θ,
+    thetasym: "\u03D1", // ϑ,
+    iota: "\u03B9", // ι,
+    kappa: "\u03BA", // κ,
+    lambda: "\u03BB", // λ,
+    mu: "\u03BC", // μ,
+    nu: "\u03BD", // ν,
+    xi: "\u03BE", // ξ,
+    omicron: "\u03BF", // ο,
+    pi: "\u03C0", // π,
+    piv: "\u03D6", // ϖ,
+    rho: "\u03C1", // ρ,
+    sigmaf: "\u03C2", // ς,
+    sigma: "\u03C3", // σ,
+    tau: "\u03C4", // τ,
+    upsilon: "\u03C5", // υ,
+    phi: "\u03C6", // φ,
+    chi: "\u03C7", // χ,
+    psi: "\u03C8", // ψ,
+    omega: "\u03C9", // ω,
+
+    // other symbols
+    rightarrow: "→",
+    infty: "∞",
+
+    micro: "µ",
+
+    // curisve script
+    // https://www.w3.org/TR/xml-entity-names/1D4.html
+    // Idea: let people enter variables, constants, etc. that don't interfere
+    // with built-in units (c), etc.
+    A: "𝓐",
+    B: "𝓑",
+    C: "𝓒",
+    D: "𝓓",
+    E: "𝓔",
+    F: "𝓕",
+    G: "𝓖",
+    H: "𝓗",
+    I: "𝓘",
+    J: "𝓙",
+    K: "𝓚",
+    L: "𝓛",
+    M: "𝓜",
+    N: "𝓝",
+    O: "𝓞",
+    P: "𝓟",
+    Q: "𝓠",
+    R: "𝓡",
+    S: "𝓢",
+    T: "𝓣",
+    U: "𝓤",
+    V: "𝓥",
+    W: "𝓦",
+    X: "𝓧",
+    Y: "𝓨",
+    Z: "𝓩",
+
+    a: "𝒂",
+    b: "𝒃",
+    c: "𝒄",
+    d: "𝒅",
+    e: "𝒆",
+    f: "𝒇",
+    g: "𝒈",
+    h: "𝒉",
+    i: "𝒊",
+    j: "𝒋",
+    k: "𝒌",
+    l: "𝒍",
+    m: "𝒎",
+    n: "𝒏",
+    o: "𝒐",
+    p: "𝒑",
+    q: "𝒒",
+    r: "𝒓",
+    s: "𝒔",
+    t: "𝒕",
+    u: "𝒖",
+    v: "𝒗",
+    w: "𝒘",
+    x: "𝒙",
+    y: "𝒚",
+    z: "𝒛"
 ```
