@@ -6,7 +6,7 @@ Instacalc is a back of the envelope tool: fast, easy, mostly-right.
 
 * **Make guesses, explain assumptions**. `15 miles/hr in /min` implies `15 miles/hr -> miles/min`. Don't error, tell the user what happened.
 
-* **User syntax is right**. Let people type the way they *think it should be* and interpret that. Don't force humans to conform to syntax.
+* **User syntax is right**. Let people write *the way they think* and interpret that. Don't force humans to conform to syntax.
 
 ## Non-goals
 
