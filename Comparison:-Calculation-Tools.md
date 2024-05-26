@@ -6,7 +6,7 @@ Instacalc hits my personal sweet spot for a calculation tool:
 * Can hide complexity (show variables, hide computations)
 * User-friendly (reasonably pretty themes)
 
-Thoughts on finding the best tool for the job.
+A few thoughts on finding the best tool for the job...
 
 ## Basic: Calculators
 <img src="https://github.com/kazad/instacalc/assets/115572/f9582570-6020-48cb-988d-2553274f2ae6" height="200">
