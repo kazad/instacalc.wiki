@@ -217,6 +217,7 @@ log_x(100)         = 4.19180655 use any base you like
 
 ### [Computer Units](https://instacalc.com/57488)
 
+```
 data sizes
 1kb                                = 1 kb
 10 gb / 5mb                        = 2,048
@@ -230,3 +231,4 @@ operations
 
 Hz (cycles/sec)
 15 Ghz * 10 bytes/cycle in MB      = 143,051.1475 MB/sec
+```
