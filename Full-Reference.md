@@ -290,33 +290,43 @@ PERMUTATION(10, 2)          = 90 or PERMUT
 
 ```
 Dates
-today                               = Sun, May 26, 2024
-tomorrow                            = Mon, May 27, 2024
-today + 5                           = Fri, May 31, 2024
-May 25 - Dec 31                     = 220 days
+today                             = Sun, May 26, 2024
+tomorrow                          = Mon, May 27, 2024
+yesterday                         = Sat, May 25, 2024
+today + 5                         = Fri, May 31, 2024
+today + 5 weeks                   = Sun, Jun 30, 2024
+May 25 - Dec 31                   = 220 days date difference
 
-Date + Time
-now                                 = Sun, May 26, 2024 1:09:49 PM
-now + 8 hours                       = Sun, May 26, 2024 9:09:49 PM
-May 25, 2024 3:00 PM + 5 hours      = Sat, May 25, 2024 8:00 PM
-5/24/24 3:00pm                      = Fri, May 24, 2024 3:00 PM
-
-Times
-2:15 + 3 hours                      = 5:15 HH:MM by default
-
-To get seconds...
-2:15.0                              = 00:02:15 use decimal point
-2m15s                               = 2m 15s use "Xm Ys"
-0:2:15                              = 00:02:15 use leading "0"
-
-Time calculations
-3:45 * 2                            = 7:30
-26.2 miles / 3:30 in mph            = 7.4857 miles/hour no decimal, hh:mm
-100m / 0:9.8 in mph                 = 22.8259 miles/hour with a decimal, mm:ss
-
-3:45 + 2:15                         = 6:00 adding times keeps the same format
-3h 45m + 2h 15m                     = 6h
+Date formats
+2024/12/05                        = Thu, Dec 5, 2024 YYYY/MM/DD
+2024.12.05                        = Thu, Dec 5, 2024 YYYY.MM.DD
+5/12/2024                         = Sun, May 12, 2024 MM/DD/YYYY
+5.12.2024                         = Thu, Dec 5, 2024 German style: MM.DD.YYYY
+2023-08-08T13:15:30Z              = Tue, Aug 8, 2023 6:15:30 AM ISO
 
 Timezones
-3pm PST in EST                      = 6:00 PM EDT
+3pm PST in EST                    = 6:00 PM EDT
+
+Date math
+200 miles / (sept 1 - jun 1)      = 2.1739 miles/day
+any order (absolute value)
+200 miles / (jun 1 - sept 1)      = 2.1739 miles/day
+
+Times: HH:MM by defau
+2:15                              = 2:15
+2:15 + 3 hours                    = 5:15
+
+To get seconds (MM:SS)
+2:15.0                            = 00:02:15 use decimal point
+2m15s                             = 2m 15s use "Xm Ys"
+00:02:15                          = 00:02:15 use leading 00: or 0:
+
+Time calculations
+3:45 * 2                          = 7:30
+26.2 miles / 3:30 in mph          = 7.4857 miles/hour no decimal, hh:mm
+100m / 0:9.8 in mph               = 22.8259 miles/hour with a decimal, mm:ss
+
+Adding times keeps original format
+3:45 + 2:15                       = 6:00
+3h 45m + 2h 15m                   = 6h
 ```
