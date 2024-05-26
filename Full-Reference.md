@@ -130,3 +130,36 @@ Row formatting
 100 cm as unit                  = 1 cm
 100 cm as tape measure          = 3' 3 3/8"
 ```
+
+### [Programming](https://instacalc.com/50008)
+
+```
+hex and binary
+0xff                                                  = 0x00ff
+0b1001                                                = 0b00001001
+hex(255)                                              = 0x00ff
+bin(9)                                                = 0b00001001
+15 mod 2                                              = 1
+
+binary operators
+bin(19)                                               = 0b00010011
+bin(7)                                                = 0b00000111
+bin(19 and 7)                                         = 0b00000011
+bin(19 or 7)                                          = 0b00010111
+bin(19 xor 7)                                         = 0b00010100
+
+data sizes assume bytes (write GB vs Gbit)
+hex(1MB)                                              = 0x00100000
+60GB / 700MB                                          = 87.77142857
+10 mbit/s in minutes per gigabyte                     = 13.6533 minutes/gigabyte
+
+More examples
+0x56ef xor 0x123a                                     = 0x44d5
+bin(0x56ef xor 0x123a)                                = 0b0100010011010101
+x = 3                                                 = 3
+x > 5                                                 = false
+15 == x * 5                                           = true
+if (x >= 3) {"at least as big"} else {"smaller"}      = at least as big
+
+y = x + 3; y + 10                                     = 16 multiple statements
+```
