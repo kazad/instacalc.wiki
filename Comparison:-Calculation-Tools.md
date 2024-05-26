@@ -57,7 +57,7 @@ Drawback: Intimidating for most users. Thousands of 1-inch wide cells. Tiny font
 
 ## Advanced: Programming tools (Frink, JS)
 
-Frink and JS/Python REPLs can be used
+Frink and JS/Python REPLs can work.
 
 Like: Powerful
 Drawback: Intimidating, finicky (not user friendly). Too formal. Not easily shareable/embeddable.
