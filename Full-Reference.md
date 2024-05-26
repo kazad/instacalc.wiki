@@ -405,3 +405,41 @@ Demo: https://instacalc.com/57432
 |tape measure, tape|Formats the result as a tape measure (feet and inches)|1.5 feet as tape = 1' 6"|
 |time|Formats a time result in unit format (Xh Ym Zs)|3661 seconds as time = 1h 1m 1s|
 |noformat|Removes any formatting from the result|1.23 as finance as noformat = 1.23|
+
+### Predefined variables
+
+```
+
+    TAU: 2 * Math.PI,
+    PI: Math.PI,
+    E: Math.E,
+    LOG10E: Math.LOG10E,
+    LOG2E: Math.LOG2E,
+    LN10: Math.LN10,
+    LN2: Math.LN2,
+    SQRT1_2: Math.SQRT1_2,
+    PHI: (1 + Math.sqrt(5)) / 2,
+    RAD: 180 / Math.PI, // acts like a constant as well
+    RADIAN: 180 / Math.PI,
+    RADIANS: 180 / Math.PI,
+    RANDOM: () => Math.random(),
+
+    // phystics constants
+    GRAVITY: () => IC.makeICObject(9.8, "m/s^2"),
+    SPEED_OF_LIGHT: () => IC.makeICObject(299792458, "m/s"),
+    C_LIGHT: () => IC.makeICObject(299792458, "m/s"),
+    SMALLG: () => IC.makeICObject(9.8, "m/s^2"),
+    BIGG: () => IC.makeICObject(6.67408e-11, "m^3/kg/s^2"),
+    PLANCK: () => IC.makeICObject(6.62607015e-34, "J s"),
+    PLANCK_REDUCED: () => IC.makeICObject(6.62607015e-34 / (2 * Math.PI), "J*s"),
+    HBAR: () => IC.makeICObject(6.62607015e-34 / (2 * Math.PI), "J s"),
+    ELECTRON_CHARGE: () => IC.makeICObject(1.602176634e-19, "coulomb"),
+    ELECTRON_MASS: () => IC.makeICObject(9.1093837015e-31, "kg"),
+    PROTON_MASS: () => IC.makeICObject(1.67262192369e-27, "kg"),
+    NEUTRON_MASS: () => IC.makeICObject(1.67492749804e-27, "kg"),
+    R_GAS: () => IC.makeICObject(8.31446261815324, "J/K/mol"),
+    F_FARADAY: () => IC.makeICObject(96485.33212331001, "coulomb/mol"),
+    AVOGADRO_CONST: () => IC.makeICObject(6.02214076e23, "1/mol"),
+    K_BOLTZMANN: () => IC.makeICObject(1.380649e-23, "J/K"),
+
+```
