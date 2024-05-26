@@ -285,3 +285,38 @@ percentile(r1:r5, 20%)      = 1.8
 COMBINATION(10, 2)          = 45 or COMBIN
 PERMUTATION(10, 2)          = 90 or PERMUT
 ```
+
+### [Date/Time](https://instacalc.com/57489)
+
+```
+Dates
+today                               = Sun, May 26, 2024
+tomorrow                            = Mon, May 27, 2024
+today + 5                           = Fri, May 31, 2024
+May 25 - Dec 31                     = 220 days
+
+Date + Time
+now                                 = Sun, May 26, 2024 1:09:49 PM
+now + 8 hours                       = Sun, May 26, 2024 9:09:49 PM
+May 25, 2024 3:00 PM + 5 hours      = Sat, May 25, 2024 8:00 PM
+5/24/24 3:00pm                      = Fri, May 24, 2024 3:00 PM
+
+Times
+2:15 + 3 hours                      = 5:15 HH:MM by default
+
+To get seconds...
+2:15.0                              = 00:02:15 use decimal point
+2m15s                               = 2m 15s use "Xm Ys"
+0:2:15                              = 00:02:15 use leading "0"
+
+Time calculations
+3:45 * 2                            = 7:30
+26.2 miles / 3:30 in mph            = 7.4857 miles/hour no decimal, hh:mm
+100m / 0:9.8 in mph                 = 22.8259 miles/hour with a decimal, mm:ss
+
+3:45 + 2:15                         = 6:00 adding times keeps the same format
+3h 45m + 2h 15m                     = 6h
+
+Timezones
+3pm PST in EST                      = 6:00 PM EDT
+```
