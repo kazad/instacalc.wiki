@@ -99,7 +99,7 @@ Construction / Tape Measure
 180 cm as tape measure                             = 5' 10 55/64"
 ```
 
-### Cell and Row formatting
+### [Cell and Row formatting](https://instacalc.com/57487)
 
 ```
 Currency formatting
