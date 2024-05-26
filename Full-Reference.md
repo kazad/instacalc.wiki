@@ -339,7 +339,7 @@ Adding times keeps original format
 ```
 ---
 
-## Data file config
+## Values from Config Data File
 
 ### Number shorthand
 
@@ -557,4 +557,95 @@ Demo: https://instacalc.com/57432
 
     rri: "RRI(nper, pv, fv) | interest rate per period of an annuity (Excel)",
     pduration: "PDURATION(rate, pv, fv) | number of periods for an annuity (Excel)",
+```
+
+### Plain English Operations
+
+```
+ add: "+",
+    "added to": "+",
+    plus: "+",
+    minus: "-",
+    times: "*",
+    "multiply by": "*",
+    "by": "*",
+    mul: "*",
+    multiply: "*",
+    "multiplied by": "*",
+    div: "/",
+    "divide by": "/",
+    "divided by": "/",
+    "out of": "/",
+    "over": "/",
+    "subtracted from": "* -1 +",
+    "take away": "-",
+    "to the power of": "^",
+    "to the power": "^",
+    "raised to the power of": "^",
+    "raised to the power": "^",
+    "raised to": "^",
+    "power": "^",
+    "pow": "^",
+    "half of": "0.5 *",
+
+    "is": " = ",
+    "are": " = ",
+    "equals": " = ",
+
+    sub: "-",
+    subtract: "-",
+    negative: "-", // three plus negative two: 3+ -2
+    modulo: " mod",
+
+    // full names for math functions
+    cosine: "cos ",
+    sine: "sin ",
+    tangent: "tan ",
+    cotangent: "cot ",
+    secant: "sec ",
+    cosecant: "csc ",
+
+    // remember: longest match first
+    "is what percentage of": " :pctof: ",
+    "is what percent of": " :pctof: ",
+    "is what pct of": " :pctof: ",
+    "is what % of": " :pctof: ",
+    "is what of": " :pctof: ",
+    "as a percentage of": " :pctof: ",
+    "as a percent of": " :pctof: ",
+    "as a pct of": " :pctof: ",
+    "as a % of": " :pctof: ",
+
+    "% of what is": "% inverse *", // 20% of what is 30 => 20% inverse * 30
+
+    "choose": ":choose:",
+    "pick": ":choose:", // wolfram alpha uses pick as choose
+    "permute": ":permute:",
+
+    "percentage of": "% of ",
+    "percent of": "% of ",
+    "pct of": "% of ",
+
+    // conversion words
+    "into a": " -> ",
+    "to a": " -> ",
+    "as a": " -> ",
+    "in a": " -> ",
+
+    "convert to": " -> ",
+    "convert": " -> ",
+    "as": " -> ",
+    "into": " -> ",
+    "to": " -> ",
+    // no "in" because it could be "inch"
+
+    // typesolve words
+    "using": " @ ",
+    "with": " @ ",
+    "at": " @ ",
+    "for": " @ ",
+
+    "per": "/",
+    "every": "/",
+    "until": "/",
 ```
