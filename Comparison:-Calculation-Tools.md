@@ -27,9 +27,9 @@ I still reach for this when I need a single one-off result.
 Soulver, Numi, etc. have a text-first approach: you have a text file, with calculations sprinkled in. Instacalc is more like a spreadsheet: you have separate cells, with text possibly added.
 
 * Likes: Simple to edit, copy/paste multiple lines, minimalist UI
-* Wishlist: Hard to separate editable variables from gnarly computed results:
+* Wishlist: Hard to separate editable variables from computed results. Here's a screenshot from my blog
 
-<img src="https://github.com/kazad/instacalc/assets/115572/1fa33fda-25dc-4310-9dec-318141c96e70" height=300 />
+<img src="https://github.com/kazad/instacalc/assets/115572/1fa33fda-25dc-4310-9dec-318141c96e70" height=400 />
 
 As a text scratchpad:
 
@@ -43,11 +43,13 @@ Chance positive test means positive result
 $$(r1 * r2)/((r1 * r2) + r3*(1-r1)) * 100      = 7.76 %
 ```
 
-Wishlist: Most of the tools have limited syntax / are based on MathJS, without the flexibility I wanted: `15 sales/day in minutes per sale`.
+I want to let people play with the variables without seeing the gnarly formula (they can click to expand it).
+
+* Feature-limited: Most scratchpad tools have a limited syntax (or are built on MathJS) without the power I wanted.
 
 * Desktop apps make it difficult to share or embed (some are web-based)
 
-Overall, I do love the clean look. I experimented with a "instacalc + scratchpad" UI here: https://calcr.com/.
+Overall, I really do like the clean look of these tools. If you like that style, I made Calcr (instacalc in scratchpad form): https://calcr.com/
 
 <img src="https://github.com/kazad/instacalc/assets/115572/13f92dad-e56c-450c-9d4d-e8b781a1fc5a" height="200">
 
