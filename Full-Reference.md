@@ -339,6 +339,45 @@ Adding times keeps original format
 ```
 ---
 
+## Data file config
+
+### Number shorthand
+
+```
+    k: 1e3,
+    hundred: 1e2,
+    thousand: 1e3,
+
+    M: 1e6, // capital
+    million: 1e6,
+    mln: 1e6,
+    mio: 1e6, // german, somehow getting more commmon
+
+    // TODO: have language packs which can add new units/scales? 
+
+    b: 1e9,
+    billion: 1e9,
+    bil: 1e9,
+    bn: 1e9,
+    bln: 1e9,
+    milliard: 1e9,
+
+    t: 1e12,
+    trillion: 1e12,
+
+    quadrillion: 1e15,
+    quintillion: 1e18,
+    sextillion: 1e21,
+    septillion: 1e24,
+
+    rad: 180 / Math.PI,
+    radian: 180 / Math.PI,
+    radians: 180 / Math.PI,
+
+    googol: 1e100,
+    googolplex: 1e1000,
+```
+
 ### Formatting Options
 
 Demo: https://instacalc.com/57432
