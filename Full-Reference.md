@@ -443,3 +443,118 @@ Demo: https://instacalc.com/57432
     K_BOLTZMANN: () => IC.makeICObject(1.380649e-23, "J/K"),
 
 ```
+
+### Function Help Reference
+
+```
+ if: "if (condition) { true action } else { false action } | ex: if (age >= 18) { type = 'adult' } else { type = 'child' }",
+
+    sin: "sin(x) | sine of x (degrees) | sin(2pi rad) for radians",
+    cos: "cos(x) | cosine of x (degrees) | cos(2pi rad) for radians",
+    tan: "tan(x) | tangent of x (degrees) | tan(2pi rad) for radians",
+    sec: "sec(x) | secant of x (degrees) | sec(2pi rad) for radians",
+    csc: "csc(x) | cosecant of x (degrees) | csc(2pi rad) for radians",
+    cot: "cot(x) | cotangent of x (degrees) | cot(2pi rad) for radians",
+
+    asin: "asin(x) | arcsine of x (result in degrees)",
+    acos: "acos(x) | arccosine of x (result in degrees)",
+    atan: "atan(x) | arctangent of x (result in degrees)",
+    atan2: "atan2(y, x) | arctangent of y/x (result in degrees)",
+    asec: "asec(x) | arcsecant of x (result in degrees)",
+    acsc: "acsc(x) | arccosecant of x (result in degrees)",
+    acot: "acot(x) | arccotangent of x (result in degrees)",
+
+    sinh: "sinh(x) | hyperbolic sine",
+    cosh: "cosh(x) | hyperbolic cosine",
+    tanh: "tanh(x) | hyperbolic tangent",
+    sech: "sech(x) | hyperbolic secant",
+    csch: "csch(x) | hyperbolic cosecant",
+    coth: "coth(x) | hyperbolic cotangent",
+    asinh: "asinh(x) | hyperbolic arcsine of x",
+    acosh: "acosh(x) | hyperbolic arccosine of x",
+    atanh: "atanh(x) | hyperbolic arctangent of x",
+    asech: "asech(x) | hyperbolic arcsecant of x",
+    acsch: "acsch(x) | hyperbolic arccosecant of x",
+    acoth: "acoth(x) | hyperbolic arccotangent of x",
+
+    abs: "abs(x) | absolute value of x",
+    ceil: "ceil(x) | ceiling of x",
+    floor: "floor(x) | floor of x",
+    round: "round(x, [decimal places]) | rounds number: round(pi) = 3, round(pi, 2) = 3.14, round(pi, .01) = 3.14",
+    roundup: "roundup(x) | round up to nearest integer",
+    rounddown: "rounddown(x) | round down to nearest integer",
+    trunc: "trunc(x) | truncate to integer",
+    int: "int(x) | truncate to integer",
+    integer: "integer(x) | truncate to integer",
+
+    hypot: "hypot(x, y) | sqrt(x^2 + y^2)",
+    exp: "exp(x) | e^x",
+    ln: "ln(x) | natural log of x",
+    log: "log(x) | log base 10 of x",
+    log2: "log2(x) | log base 2 of x",
+    log_2: "log2(x) | log base 2 of x",
+    log10: "log10(x) | log base 10 of x",
+    log_10: "log10(x) | log base 10 of x",
+    sqrt: "sqrt(x) | square root of x",
+    cuberoot: "cuberoot(x) | cube root of x",
+    pow: "pow(x, y) | x^y",
+    root: "root(x, y) | x^(1/y)",
+
+    mod: "mod(x, y) | x modulo (remainder) y",
+    gcd: "gcd(x, y) | greatest common divisor of x and y",
+    lcm: "lcm(x, y) | least common multiple of x and y",
+    sign: "sign(x) | sign of x (-1, 0, or 1)",
+    clamp: "clamp(x, min, max) | min <= x <= max",
+
+    square: "square(x) | x^2",
+    cube: "cube(x) | x^3",
+
+    max: "max(r1:r3) or max(x, y, ...) | maximum of values",
+    min: "min(r1:r3) or min(x, y, ...) | minimum of values",
+    avg: "avg(r1:r3) or avg(x, y, ...) | average of values",
+    sum: "sum(r1:r3) or sum(x, y, ...) | sum of values",
+    total: "total(r1:r3) or total(x, y, ...) | sum of values",
+    average: "average(r1:r3) or average(x, y, ...) | average of values",
+    product: "product(r1:r3) or product(x, y, ...) | product of values",
+    sub: "sub(x, y) | subtract y from x",
+    subtract: "subtract(x, y) | subtract y from x",
+    divide: "divide(x, y) | divide x by y",
+    quotient: "quotient(x, y) | divide x by y",
+
+    mean: "mean(r1:r3) or mean(x, y, ...) | mean of values",
+    mode: "mode(r1:r3) or mode(x, y, ...) | mode of values",
+    median: "median(r1:r3) or median(x, y, ...) | median of values",
+    geomean: "geomean(r1:r3) or geomean(x, y, ...) | geometric mean of values",
+
+    var: "var(r1:r3) or var(x, y, ...) | variance of values",
+    variance: "variance(r1:r3) or variance(x, y, ...) | variance of values",
+    stddev: "stddev(r1:r3) or stddev(x, y, ...) | standard deviation of values",
+    range: "range(r1:r3) or range(x, y, ...) | range of values",
+    count: "count(r1:r3) or count(x, y, ...) | count of values",
+    percentile: "percentile(r1:r3, p) or percentile(x, y, ..., p) | pth percentile of values",
+
+    combin: "combination(n, k) | n choose k",
+    combination: "combination(n, k) | n choose k",
+    c: "combination(n, k) | n choose k",
+    permut: "permutation(n, k) | n permute k",
+    permutation: "permutation(n, k) | n permute k",
+    p: "permutation(n, k) | n permute k",
+
+    // excel functions
+    pmt: "PMT(rate, nper, pv, [fv (optional)], [type]) | loan payment (Excel)",
+    ipmt: "IPMT(rate, per, nper, pv, [fv (optional)], [type]) | interest payment (Excel)",
+    ppmt: "PPMT(rate, per, nper, pv, [fv (optional)], [type]) | payment on the principal (Excel)",
+
+    ispmt: "ISPMT(rate, per, nper, pv) | interest payment specific period (Excel)",
+
+    pv: "PV(rate, nper, pmt, [fv (optional)], [type]) | present value of an investment (Excel)",
+    fv: "FV(rate, nper, pmt, [pv (optional)], [type]) | future value of an investment (Excel)",
+    irr: "IRR(values, [guess (optional]) | internal rate of return (Excel)",
+    npv: "NPV(rate, r1:r5) or NPV(rate, val1, val2...) | net present value (Excel)",
+
+    rate: "RATE(nper, pmt, pv, [fv (optional)], [type], [guess]) | interest rate per period of an annuity (Excel)",
+    nper: "NPER(rate, pmt, pv, [fv (optional)], [type]) | number of periods for an annuity (Excel)",
+
+    rri: "RRI(nper, pv, fv) | interest rate per period of an annuity (Excel)",
+    pduration: "PDURATION(rate, pv, fv) | number of periods for an annuity (Excel)",
+```
