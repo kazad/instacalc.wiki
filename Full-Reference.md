@@ -129,6 +129,13 @@ Row formatting
 100 cm as value                 = 100
 100 cm as unit                  = 1 cm
 100 cm as tape measure          = 3' 3 3/8"
+
+123 as roman                    = CXXIII roman numerals
+1234567 cm as scaled            = 12.3457 km better units
+1234567 as nearest 1k           = 1,235,000
+pi to 2 decimals                = 3.14
+1234 seconds as time            = 20m 34s
+123 as finance as noformat      = 123
 ```
 
 ### [Other number features](https://instacalc.com/50013)
