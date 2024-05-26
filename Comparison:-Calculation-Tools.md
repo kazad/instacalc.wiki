@@ -1,4 +1,10 @@
-Instacalc hits my personal sweet spot for a calculation tool.
+Instacalc hits my personal sweet spot for a calculation tool:
+ 
+* Easy access (no install)
+* Anonymous sharing / embeds
+* Powerful yet flexible syntax
+* Can hide complexity (show variables, hide computations)
+* User-friendly (reasonably pretty themes)
 
 Thoughts on finding the best tool for the job.
 
