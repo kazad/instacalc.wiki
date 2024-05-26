@@ -447,7 +447,6 @@ Demo: https://instacalc.com/57432
 ### Function Help Reference
 
 ```
- if: "if (condition) { true action } else { false action } | ex: if (age >= 18) { type = 'adult' } else { type = 'child' }",
 
     sin: "sin(x) | sine of x (degrees) | sin(2pi rad) for radians",
     cos: "cos(x) | cosine of x (degrees) | cos(2pi rad) for radians",
@@ -562,7 +561,7 @@ Demo: https://instacalc.com/57432
 ### Plain English Operations
 
 ```
- add: "+",
+    add: "+",
     "added to": "+",
     plus: "+",
     minus: "-",
@@ -653,7 +652,7 @@ Demo: https://instacalc.com/57432
 ### Alternate symbols
 
 ```
-"×": "*",
+    "×": "*",
     "✕": "*", // multiplication X
     "÷": "/",
     "⁄": "/",
