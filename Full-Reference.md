@@ -195,3 +195,22 @@ if (x >= 3) {"at least as big"} else {"smaller"}      = at least as big
 
 y = x + 3; y + 10                                     = 16 multiple statements
 ```
+
+### [Scientific (Trig, logs, etc.)](https://instacalc.com/50007)
+
+```
+PI                 = 3.14159265 constants
+E                  = 2.71828183
+
+sin(30)            = 0.5 degrees
+sin(PI/4 rad)      = 0.70710678 radians
+exp(2)             = 7.3890561 e^x
+E^2                = 7.3890561 alternative
+ln(2)              = 0.69314718 "ln" is natural log
+log(2)             = 0.30103 "log" is base 10
+log_2(16)          = 4 "log_2" is log base 2
+
+x = 3              = 3
+log_x(100)         = 4.19180655 use any base you like
+6.022e23           = 6.022e23 scientific notation
+```
