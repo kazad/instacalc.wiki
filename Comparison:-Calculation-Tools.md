@@ -11,7 +11,7 @@ Instacalc hits my personal sweet spot for a calculation tool:
 
 A few thoughts on finding the best tool for the job...
 
-| Tool                     | Features   | Ease of Use | Sharing
+| Tool                     | Features   | Ease of Use | Share/embed
 |--------------------------|------------|-------------|--------
 | Basic Calculators        | Low        | High        | Low
 | Instacalc                | Med/High   | Med/High    | High
