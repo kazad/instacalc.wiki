@@ -11,13 +11,13 @@ Instacalc hits my personal sweet spot for a calculation tool:
 
 A few thoughts on finding the best tool for the job...
 
-| Tool                     | Features   | Ease of Use |
-|--------------------------|------------|-------------|
-| Basic Calculators        | Low        | High        |
-| Instacalc                | Med/High   | Med/High    |
-| Text-based Scratchpads   | Medium     | Med/High    |
-| Spreadsheets             | High       | Low         |
-| Programming Tools        | High       | Low         |
+| Tool                     | Features   | Ease of Use | Sharing
+|--------------------------|------------|-------------|--------
+| Basic Calculators        | Low        | High        | Low
+| Instacalc                | Med/High   | Med/High    | High
+| Text-based Scratchpads   | Med/High   | Med/High    | Low
+| Spreadsheets             | High       | Low         | Low
+| Programming Tools        | High       | Low         | Low
 
 ## Basic: Calculators
 <img src="https://github.com/kazad/instacalc/assets/115572/f9582570-6020-48cb-988d-2553274f2ae6" height="200">
