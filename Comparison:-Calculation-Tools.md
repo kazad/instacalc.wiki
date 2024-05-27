@@ -2,7 +2,7 @@ Instacalc hits my personal sweet spot for a calculation tool:
  
 * Easy access (web-based, zero install)
 * Anonymous sharing / embeds
-* Powerful yet flexible syntax
+* Powerful yet forgiving syntax
 * Can hide complexity (show variables, hide computations)
 * User-friendly (reasonably pretty themes)
 
@@ -71,13 +71,12 @@ Spreadsheets are the big-boy number crunching tool.
 <img src="https://github.com/kazad/instacalc/assets/115572/2c78a14d-bb3a-4396-ae90-87a7223befd0" height=200 />
 
 
-Like: Very powerful, well, known
+Like: Very powerful, well-known
 
-Drawback: Intimidating for most users. Thousands of 1-inch wide cells. Tiny fonts. Difficult syntax (no commas in numbers!). Feels formal and stodgy. Difficult sharing/embedding (possible, but a pain -- want anonymous).
+Drawback: Overkill and intimidating for most users. Thousands of 1-inch wide cells. Tiny fonts. Difficult syntax (no commas in numbers!). Feels formal. Difficult to share/embed quickly and anonymously.
 
 ## Advanced: Programming tools (Frink, JS)
 
 <img src="https://github.com/kazad/instacalc/assets/115572/f498d85a-4ea5-4d0f-8573-1ddd1d71912b" height="250">
-
 
 Frink and JS/Python REPLs can work for quick calculations, but they are programming languages, and too difficult for the average user.
