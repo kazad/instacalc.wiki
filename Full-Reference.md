@@ -701,6 +701,18 @@ Demo: https://instacalc.com/57432
     zloty: "(PLN, Polish Zloty)",
     krona: "(SEK, Swedish Krona)",
     franc: "(CHF, Swiss Franc)",
+    quetzal: "(GTQ Guatemalan Quetzal)",
+    shekel: "(ILS, Israeli Shekel)",
+    dong: "(VND, Vietnamese Dong)",
+    dinar: "(KWD, Kuwaiti Dinar)",
+    kuna: "(HRK, Croatian Kuna)",
+    birr: "(ETB, Ethiopian Birr)",
+    taka: "(BDT, Bangladeshi Taka)",
+    forint: "(HUF, Hungarian Forint)",
+    rupiah: "(IDR, Indonesian Rupiah)",
+    kyat: "(MMK, Burmese Kyat)",
+    naira: "(NGN, Nigerian Naira)",
+    bolivar: "(VES, Venezuelan Bolivar)",
 ```
 
 ### Symbol insertion: "\symbol", like `\Alpha`
