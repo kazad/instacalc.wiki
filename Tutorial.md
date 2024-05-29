@@ -19,3 +19,10 @@ Mobile app
 Coming from Excel
 
 Coming from Javascript
+
+Example:
+- building a budget
+- making a driving calculator
+- embedding on website
+- sharing a link
+- overriding default values in shared link
