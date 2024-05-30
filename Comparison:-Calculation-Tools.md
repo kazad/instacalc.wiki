@@ -3,7 +3,7 @@ Instacalc hits my personal sweet spot for a calculation tool:
 * Easy access (web-based, zero install)
 * Anonymous sharing / embeds
 * Powerful yet forgiving syntax
-* Can hide complexity (show variables, hide computations)
+* Can hide complexity (show editable parameters, hide complex calculations)
 * User-friendly (reasonably pretty themes)
 
 ![image](https://github.com/kazad/instacalc/assets/115572/ed7d048e-1d99-421b-90c7-b3647ad15a9e)
