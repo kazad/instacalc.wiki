@@ -41,13 +41,13 @@ hex(1kb)                                                  = 0x0400
 $25/hour in hours until $2000                             = 80 hours/2000 USD
 ```
 
-## Cents per mile, dollars per mile
+## Cents per mile, dollars per mile, dollars per trip
 
 <img height="400" alt="wolfram-cents-per-mile" src="https://github.com/kazad/instacalc/assets/115572/81c7564a-5da5-44a8-a3bf-70f7891f9343">
 
 <img height="400" alt="wolfram-huh-conversion" src="https://github.com/kazad/instacalc/assets/115572/25d9ea83-359a-4ce2-8dba-663b15144558">
 
-<img height="400" src="https://github.com/kazad/instacalc/assets/115572/b0792b84-a553-45ca-8d2b-d604c92ea2d1">
+<img height="200" src="https://github.com/kazad/instacalc/assets/115572/b0792b84-a553-45ca-8d2b-d604c92ea2d1">
 
 ## Dates
 
