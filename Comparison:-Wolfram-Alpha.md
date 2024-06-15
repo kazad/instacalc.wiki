@@ -3,11 +3,12 @@ Wolram Alpha is the gold standard for most unit processing. Sometimes, though, i
 ```
 30 miles per gallon in cents per mile at $3/gallon        = 10 cents/mile
 30 miles per gallon in dollars per mile at $3/gallon      = 0.1 dollars/mile
+200 miles at 300wh/mile with $.17/kwh                     = $10.20
 
 200 miles / (sept 1 - jun 1)                              = 2.1739 miles/day
 2tb/46minute in MBps                                      = 796.7476 MBps
 
-.600kg = 23 bhd                                           = 38.3333 bhd/kg
+.600kg = 23 bhd                                           = 38.3333 BHD/kg
 
 $.27 per watt in dollars per 400w                         = 108 dollars/400 w
 274 watt-hours per mile in mpge                           = 122.9927 MPGe
@@ -45,6 +46,8 @@ $25/hour in hours until $2000                             = 80 hours/2000 USD
 <img height="400" alt="wolfram-cents-per-mile" src="https://github.com/kazad/instacalc/assets/115572/81c7564a-5da5-44a8-a3bf-70f7891f9343">
 
 <img height="400" alt="wolfram-huh-conversion" src="https://github.com/kazad/instacalc/assets/115572/25d9ea83-359a-4ce2-8dba-663b15144558">
+
+<img height="400" src="https://github.com/kazad/instacalc/assets/115572/b0792b84-a553-45ca-8d2b-d604c92ea2d1">
 
 ## Dates
 
